@@ -1,0 +1,30 @@
+# Core
+langchain
+langgraph>=0.0.10
+pydantic>=2.0.0
+
+# Database Clients
+qdrant-client>=1.7.0
+neo4j>=5.14.0
+redis>=5.0.0
+psycopg2-binary>=2.9.0
+
+# Streaming
+confluent-kafka>=2.3.0
+
+# AI / ML
+torch>=2.1.0
+transformers>=4.36.0
+accelerate>=0.25.0
+bitsandbytes>=0.41.0
+sentence-transformers>=2.2.0
+fastembed>=0.2.0
+rank_bm25>=0.2.2
+guardrails-ai>=0.4.0
+instructor>=0.5.0
+
+# Utilities
+python-dotenv>=1.0.0
+tiktoken>=0.5.0
+numpy>=1.24.0
+networkx>=3.0
